@@ -12,16 +12,16 @@ export default function FAQSection() {
       icon: HelpCircle,
       questions: [
         {
-          q: 'What is BOIL and how does it work?',
-          a: 'BOIL is a revolutionary DeFi platform that connects real-world energy production with blockchain technology. By staking BOIL tokens, you earn real yield generated from verified oil and gas production revenue. Unlike traditional yield farming, BOIL rewards are backed by tangible assets and actual business operations.'
+          q: 'What is SILIKA and how does it work?',
+          a: 'SILIKA is a Real World Asset (RWA) tokenization platform that connects silica sand mining operations with blockchain technology. By staking SILIKA tokens, you earn real yield generated from verified mineral production revenue. SILIKA is backed by 137.77M m³ of verified silica sand reserves with a 159-year reserve life, operating through CV. MTS (Phase 1) and PT. MPS (Phase 3 expansion) entities in Indonesia.'
         },
         {
-          q: 'How is BOIL different from other DeFi protocols?',
-          a: 'BOIL offers Real Yield - returns generated from actual revenue-producing energy assets, not token emissions. Each Energy Yield Pool corresponds to verified production sites with transparent, oracle-verified data. This creates sustainable, long-term value backed by a trillion-dollar industry.'
+          q: 'How is SILIKA different from other DeFi protocols?',
+          a: 'SILIKA offers Real Yield — returns generated from actual revenue-producing mining assets, not token emissions. With 5-year revenue projections from $2.6M to $62.7M (+2,311% growth), an IRR of 17.4%, and EBITDA of $24.9M by Year 5, SILIKA creates sustainable value backed by the $27.77B global silica sand market (projected >$43B by 2030). Real-time on-chain verification via PoP Oracle + DRTR ensures full transparency.'
         },
         {
-          q: 'Is BOIL regulated and compliant?',
-          a: 'Yes. BOIL operates within regulatory frameworks and works with licensed energy operators. Our smart contracts are audited by leading security firms including CertiK, and we maintain compliance with securities laws through proper tokenization structures.'
+          q: 'Is SILIKA regulated and compliant?',
+          a: 'Yes. SILIKA holds IUP-OPK Production Licenses and AMDAL Environmental Impact Assessments (75–105 day compliance timeline). Digital assets are registered with OJK (Indonesia\'s Financial Services Authority) and aligned with SEC Howey Test evaluations. Smart contract insurance budget is ~$245K/year covering property, cyber, and contract risks. Third-party geological assessments verify the 137.77M m³ reserve-to-token ratio.'
         }
       ]
     },
@@ -30,12 +30,12 @@ export default function FAQSection() {
       icon: Lock,
       questions: [
         {
-          q: 'How do I start staking BOIL tokens?',
-          a: 'Simply connect your Web3 wallet (MetaMask, WalletConnect, etc.), select an Energy Yield Pool, choose your lock duration, and stake your BOIL tokens. You\'ll receive stBOIL tokens representing your staked position, which automatically accrue yield over time.'
+          q: 'How do I start staking SILIKA tokens?',
+          a: 'Simply connect your Web3 wallet (MetaMask, WalletConnect, etc.), select a Mining Yield Pool, choose your lock duration, and stake your SILIKA tokens. You\'ll receive stSILIKA tokens representing your staked position, which automatically accrue yield over time.'
         },
         {
           q: 'What are lock duration multipliers?',
-          a: 'Lock multipliers reward long-term commitment. The longer you stake, the higher your yield: Flexible (1.0×), 30 days (1.1×), 90 days (1.25×), 180 days (1.5×), and 365 days (2.0×). These multipliers directly increase your APY and total rewards.'
+          a: 'SILIKA offers tiered staking: Flexible (8–12% APY), 30 days (15% APY), 90 days (22% APY + 15% quarterly revenue share from silica sales), 180 days (35% APY), and 365 days (53% APY — maximum rate). The 90-day tier uniquely combines yield with revenue share, providing both staking returns and direct profit participation.'
         },
         {
           q: 'Can I unstake before my lock period ends?',
@@ -53,15 +53,15 @@ export default function FAQSection() {
       questions: [
         {
           q: 'How do NFT boosts work?',
-          a: 'Energy NFTs provide additional yield multipliers when held in your wallet. Standard NFTs give +10%, Pro +25%, Elite +50%, and Legendary +100% boost. NFT boosts stack with lock duration multipliers for maximum APY.'
+          a: 'Mining NFTs provide additional yield multipliers when held in your wallet. Standard NFTs give +10%, Pro +25%, Elite +50%, and Legendary +100% boost. NFT boosts stack with lock duration multipliers for maximum APY.'
         },
         {
-          q: 'Where can I get Energy NFTs?',
-          a: 'Energy NFTs can be minted during special events, earned through community quests, purchased from our marketplace, or received as rewards for early stakers and ambassadors. Some NFTs are also awarded to top performers and long-term holders.'
+          q: 'Where can I get Mining NFTs?',
+          a: 'Mining NFTs can be minted during special events, earned through community quests, purchased from our marketplace, or received as rewards for early stakers and ambassadors. Some NFTs are also awarded to top performers and long-term holders.'
         },
         {
           q: 'Can I stack multiple NFTs?',
-          a: 'Yes, but with a cap. You can stack up to 2 Energy NFTs to maximize your boost, with a total limit of 2.5× combined multiplier. This prevents whale manipulation while rewarding active community members.'
+          a: 'Yes, but with a cap. You can stack up to 2 Mining NFTs to maximize your boost, with a total limit of 2.5× combined multiplier. This prevents whale manipulation while rewarding active community members.'
         }
       ]
     },
@@ -71,15 +71,15 @@ export default function FAQSection() {
       questions: [
         {
           q: 'How is production data verified?',
-          a: 'We use a multi-layer verification system: (1) Licensed operators submit production reports, (2) Independent Oracle nodes validate data, (3) Multi-signature consensus (3/5 validators) required, (4) On-chain data posting. All data is cryptographically signed and publicly auditable.'
+          a: 'We use a multi-layer verification system: (1) Licensed mining operators submit production reports, (2) Independent Oracle nodes validate data, (3) Multi-signature consensus (3/5 validators) required, (4) On-chain data posting. All data is cryptographically signed and publicly auditable.'
         },
         {
           q: 'What security measures protect my funds?',
-          a: 'BOIL employs multiple security layers: smart contracts audited by CertiK and Hacken, multi-sig wallet controls, time-locked upgrades, bug bounty programs, insurance fund reserves, and continuous monitoring. We\'ve never had a security breach.'
+          a: 'SILIKA employs multiple security layers: audited smart contracts, multi-sig wallet controls, time-locked upgrades, bug bounty programs, insurance fund reserves, and continuous monitoring.'
         },
         {
           q: 'Can I see real-time production data?',
-          a: 'Yes! Our dashboard shows live metrics: daily production (bpd), revenue per cycle, distribution schedules, and pool performance. All data is sourced from oracle feeds and cross-verified with public energy databases.'
+          a: 'Yes! Our dashboard shows live metrics: daily SiO₂ output (tpd), revenue per cycle, distribution schedules, and pool performance. All data is sourced from oracle feeds and cross-verified with mining operation records.'
         }
       ]
     },
@@ -88,26 +88,26 @@ export default function FAQSection() {
       icon: Coins,
       questions: [
         {
-          q: 'What is the BOIL token supply?',
-          a: 'BOIL has a fixed maximum supply of 100,000,000 tokens with deflationary mechanics. 20% of production revenue is used for buyback & burn, continuously reducing circulating supply. Current circulating supply and burn stats are visible on our dashboard.'
+          q: 'What is the SILIKA token supply?',
+          a: 'SILIKA is a BEP-20 token on BSC with a fixed supply of 2,500,000,000 (2.5B) tokens at $0.015 each. Token distribution: Public Sale 20% (500M), Private & Seed 20% (500M), Reserve Backing Pool 20% (500M), Ecosystem & DeFi 15% (375M), Team 10% (250M), Buyback Reserve 6% (150M), Advisors 5% (125M), Community 4% (100M). All allocations have structured vesting schedules.'
         },
         {
           q: 'How does the buyback mechanism work?',
-          a: 'A portion of energy production profits (20%) is automatically used to buy BOIL tokens from the market and permanently burn them. This creates constant buy pressure and token scarcity, supporting long-term price appreciation.'
+          a: '15% of silica production revenue is allocated to buyback, and 30% goes to revenue share for token holders. Combined with staking yields (8–53% APY), this three-pillar model — Yield + Discount + Governance — ensures continuous token demand backed by real operating revenue from CV. MTS and PT. MPS mining operations.'
         },
         {
-          q: 'What determines BOIL token price?',
-          a: 'BOIL price is determined by market forces on decentralized exchanges. Key factors include: production revenue growth, staking demand, buyback volume, overall DeFi market conditions, and adoption rates. Real yield provides fundamental value support.'
+          q: 'What determines SILIKA token price?',
+          a: 'SILIKA price is determined by market forces on decentralized exchanges. Key factors include: production revenue growth, staking demand, buyback volume, overall DeFi market conditions, and adoption rates. Real yield from mining provides fundamental value support.'
         }
       ]
     },
     {
-      category: 'Energy Pools',
+      category: 'Mining Pools',
       icon: BarChart3,
       questions: [
         {
-          q: 'What are Energy Yield Pools?',
-          a: 'Each pool represents a real energy production asset (oil field, refinery, etc.) tokenized as an Energy Production Token (EPT). When you stake in a pool, you earn yield from that specific asset\'s production revenue, verified by oracles.'
+          q: 'What are Mining Yield Pools?',
+          a: 'Each pool represents a real silica sand mining entity. CV. MTS Extraction Pool covers Phase 1 construction & industrial grade SiO₂ ($15–$28/ton). PT. MPS Industrial Pool handles Phase 3 glass & optical/PV grade ($50–$220/ton). The Semiconductor Grade Pool targets ultra-high purity at $5K–$17K/ton. Market grades progress from 6.7% to 83.4%+ margins.'
         },
         {
           q: 'How do I choose the best pool?',
@@ -115,7 +115,7 @@ export default function FAQSection() {
         },
         {
           q: 'Can new pools be added?',
-          a: 'Yes! BOIL\'s modular architecture allows new Energy Yield Pools to be deployed as new production projects are tokenized. Community governance (DAO) votes on adding new pools to ensure quality and sustainability.'
+          a: 'Yes! SILIKA\'s modular architecture allows new Mining Yield Pools to be deployed as new mining concessions are tokenized. Community governance (DAO) votes on adding new pools to ensure quality and sustainability.'
         }
       ]
     }
@@ -134,7 +134,7 @@ export default function FAQSection() {
             <span className="gradient-text-premium">Frequently Asked Questions</span>
           </h2>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            Everything you need to know about BOIL staking and energy yield pools
+            Everything you need to know about SILIKA staking and mining yield pools
           </p>
         </div>
 

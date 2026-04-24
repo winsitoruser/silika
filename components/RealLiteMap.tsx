@@ -2,11 +2,13 @@
 
 import { useState } from 'react'
 import dynamic from 'next/dynamic'
-import { MapPin, TrendingUp, Droplet, DollarSign, Users, Globe, Maximize2, Minimize2, Building2, Landmark } from 'lucide-react'
+import { MapPin, TrendingUp, Mountain, DollarSign, Users, Globe, Maximize2, Minimize2, Building2, Landmark } from 'lucide-react'
 
 // Dynamic import untuk Pigeon Maps (lightweight alternative)
-const Map = dynamic(() => import('pigeon-maps').then((mod) => mod.Map), { ssr: false })
-const Marker = dynamic(() => import('pigeon-maps').then((mod) => mod.Marker), { ssr: false })
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const Map = dynamic(() => import('pigeon-maps').then((mod) => mod.Map as any), { ssr: false }) as any
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const Marker = dynamic(() => import('pigeon-maps').then((mod) => mod.Marker as any), { ssr: false }) as any
 
 export default function RealLiteMap() {
   const [selectedSite, setSelectedSite] = useState<number | null>(1)
@@ -24,45 +26,45 @@ export default function RealLiteMap() {
   const productionSites = [
     {
       id: 1,
-      name: 'South Sumatra Energy Block',
-      location: 'Sumatera Selatan, Indonesia',
-      coordinates: [-3.3194, 104.9145] as [number, number],
+      name: 'CV. MTS Extraction Site',
+      location: 'Indonesia · Phase 1 Operations',
+      coordinates: [-2.1315, 106.1169] as [number, number],
       status: 'active',
-      production: 'Coming Soon',
-      tvl: '$0',
-      apy: '58%',
+      production: '$15–$28/ton',
+      tvl: '$3.14M CAPEX',
+      apy: '22%',
       stakers: 0,
-      pool: 'Sumatra Oil & Gas Pool',
+      pool: 'CV. MTS Extraction Pool',
       region: 'Southeast Asia',
-      operator: 'BOIL Energy Indonesia',
+      operator: 'CV. MTS',
     },
     {
       id: 2,
-      name: 'Riau Production Field',
-      location: 'Riau Province, Indonesia',
-      coordinates: [0.5071, 101.4478] as [number, number],
+      name: 'SiO\u2082 Processing & Purification Hub',
+      location: 'Indonesia · Washing & Grading',
+      coordinates: [-2.7441, 107.6459] as [number, number],
       status: 'active',
-      production: 'Coming Soon',
-      tvl: '$0',
-      apy: '62%',
+      production: '$50–$220/ton',
+      tvl: '$7.5M allocated',
+      apy: '35%',
       stakers: 0,
-      pool: 'Riau Energy Pool',
+      pool: 'Processing Hub Pool',
       region: 'Southeast Asia',
-      operator: 'BOIL Energy Indonesia',
+      operator: 'CV. MTS / PT. MPS',
     },
     {
       id: 3,
-      name: 'Papua New Guinea LNG Project',
-      location: 'Papua New Guinea',
-      coordinates: [-6.3150, 143.9555] as [number, number],
+      name: 'PT. MPS Industrial Expansion',
+      location: 'Indonesia · Phase 3 Scaling',
+      coordinates: [-0.0263, 109.3425] as [number, number],
       status: 'exploration',
-      production: 'Coming Soon',
-      tvl: '$0',
-      apy: '75%',
+      production: '$5K–$17K/ton',
+      tvl: '$24M CAPEX',
+      apy: '53%',
       stakers: 0,
-      pool: 'PNG Gas Reserve Pool',
-      region: 'Pacific',
-      operator: 'BOIL Pacific Energy JV',
+      pool: 'PT. MPS Industrial Pool',
+      region: 'Southeast Asia',
+      operator: 'PT. MPS',
     },
   ]
 
@@ -89,10 +91,10 @@ export default function RealLiteMap() {
         <div className="text-center mb-12">
           <span className="badge-success mb-3 inline-block">GEOLOGICAL SURVEY MAP</span>
           <h2 className="text-4xl md:text-5xl font-heading mb-4">
-            <span className="gradient-text">Energy Resource Locations</span>
+            <span className="gradient-text">Silica Mining Locations</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto font-mono text-sm">
-            Technical geological survey map showing verified energy production sites across Southeast Asia & Pacific region
+            Technical geological survey map showing verified silica sand mining & processing sites across Indonesia
           </p>
         </div>
 
@@ -103,7 +105,7 @@ export default function RealLiteMap() {
             <div className="flex items-center justify-between p-4 bg-boil-darker border-b border-boil-border">
               <div className="flex items-center space-x-2">
                 <Globe className="w-5 h-5 text-primary" />
-                <span className="font-semibold font-mono">BOIL Energy Geological Survey</span>
+                <span className="font-semibold font-mono">SILIKA Mining Geological Survey</span>
               </div>
               <div className="flex items-center space-x-3">
                 <div className="flex items-center space-x-2">
@@ -143,7 +145,7 @@ export default function RealLiteMap() {
                 center={center}
                 zoom={zoom}
                 provider={tileProviders[mapProvider]}
-                onBoundsChanged={({ center, zoom }) => {
+                onBoundsChanged={({ center, zoom }: { center: [number, number]; zoom: number }) => {
                   setCenter(center)
                   setZoom(zoom)
                 }}
@@ -307,7 +309,7 @@ export default function RealLiteMap() {
                   <div>
                     <div className="text-xs text-gray-500 mb-1">Production</div>
                     <div className="flex items-center">
-                      <Droplet size={16} className="text-primary mr-1" />
+                      <Mountain size={16} className="text-primary mr-1" />
                       <span className="font-semibold text-sm">{site.production}</span>
                     </div>
                   </div>

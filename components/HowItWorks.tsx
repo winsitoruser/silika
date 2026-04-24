@@ -11,7 +11,7 @@ export default function HowItWorks() {
             <span className="gradient-text">How It Works</span>
           </h2>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            Four simple steps to start earning real yield from energy production
+            Four simple steps to start earning real yield from silica sand production
           </p>
         </div>
 
@@ -26,7 +26,7 @@ export default function HowItWorks() {
                 <div className="text-4xl font-bold text-boil-primary mb-3">01</div>
                 <h3 className="text-xl font-bold mb-3">Connect Wallet</h3>
                 <p className="text-sm text-gray-400">
-                  Connect your Web3 wallet to the BOIL staking platform
+                  Connect your Web3 wallet to the SILIKA staking platform
                 </p>
               </div>
               {/* Connector Line - Hidden on mobile */}
@@ -42,7 +42,7 @@ export default function HowItWorks() {
                 <div className="text-4xl font-bold text-boil-secondary mb-3">02</div>
                 <h3 className="text-xl font-bold mb-3">Choose Pool & Lock</h3>
                 <p className="text-sm text-gray-400">
-                  Select an Energy Yield Pool and lock duration for higher multipliers
+                  Select a Mining Yield Pool and lock duration for higher multipliers
                 </p>
               </div>
               <div className="hidden lg:block absolute top-1/2 -right-4 w-8 h-0.5 bg-gradient-to-r from-boil-secondary to-transparent"></div>
@@ -57,7 +57,7 @@ export default function HowItWorks() {
                 <div className="text-4xl font-bold text-boil-accent mb-3">03</div>
                 <h3 className="text-xl font-bold mb-3">Earn Real Yield</h3>
                 <p className="text-sm text-gray-400">
-                  Your stBOIL accrues yield from verified energy production revenues
+                  Your stSILIKA accrues yield from verified silica production revenues
                 </p>
               </div>
               <div className="hidden lg:block absolute top-1/2 -right-4 w-8 h-0.5 bg-gradient-to-r from-boil-accent to-transparent"></div>
@@ -84,10 +84,10 @@ export default function HowItWorks() {
           <div className="inline-block bg-boil-card border border-boil-primary/50 rounded-2xl p-8 max-w-2xl">
             <h3 className="text-2xl font-bold mb-4">Ready to Start Earning?</h3>
             <p className="text-gray-400 mb-6">
-              Join thousands of BOIL stakers earning real yield from energy production
+              Join SILIKA stakers earning real yield from silica sand production
             </p>
             <button className="btn-primary text-lg px-10 py-4">
-              Start Staking Now
+              Stake SILIKA Now
             </button>
           </div>
         </div>

@@ -1,39 +1,30 @@
 import type { Metadata } from 'next'
-import { Inter, Poppins, IBM_Plex_Sans, Playfair_Display } from 'next/font/google'
+import { Inter, Plus_Jakarta_Sans } from 'next/font/google'
 import './globals.css'
 import './leaflet.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
+import Web3Provider from '@/components/Web3Provider'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
-const poppins = Poppins({ 
-  weight: ['300', '400', '500', '600', '700', '800'],
+const jakarta = Plus_Jakarta_Sans({ 
+  weight: ['400', '500', '600', '700', '800'],
   subsets: ['latin'], 
-  variable: '--font-poppins' 
-})
-const ibmPlexSans = IBM_Plex_Sans({ 
-  weight: ['300', '400', '500', '600', '700'],
-  subsets: ['latin'], 
-  variable: '--font-ibm' 
-})
-const playfair = Playfair_Display({ 
-  weight: ['400', '500', '600', '700', '800', '900'],
-  subsets: ['latin'], 
-  variable: '--font-playfair' 
+  variable: '--font-jakarta' 
 })
 
 export const metadata: Metadata = {
-  title: 'BOIL Staking - Energy Yield Pools',
-  description: 'Stake BOIL tokens and earn real yield from energy production assets. Join the decentralized energy revolution.',
-  themeColor: '#0B0B0F',
+  title: 'SILIKA - Silica Sand Mining & RWA Tokenization',
+  description: 'Tokenized silica sand mining operations backed by 197M+ tons of verified reserves. Stake SILIKA tokens and earn real yield from industrial-grade SiO\u2082 production.',
+  themeColor: '#03161A',
   openGraph: {
-    title: 'BOIL Staking - Energy Yield Pools',
-    description: 'Stake BOIL tokens and earn real yield from energy production assets.',
-    url: 'https://boiltoken.energy',
-    siteName: 'BOIL Energy',
+    title: 'SILIKA - Silica Sand Mining & RWA Tokenization',
+    description: 'Real World Asset tokenization of silica sand mining. Earn real yield from verified mineral production.',
+    url: 'https://silikaproject.com',
+    siteName: 'SILIKA Project',
     images: [
       {
-        url: 'https://boiltoken.energy/images/og-image.jpg',
+        url: 'https://silikaproject.com/images/og-image.jpg',
         width: 1200,
         height: 630,
       },
@@ -42,10 +33,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@boil_token',
-    title: 'BOIL Staking - Energy Yield Pools',
-    description: 'Stake BOIL tokens and earn real yield from energy production assets.',
-    images: ['https://boiltoken.energy/images/og-image.jpg'],
+    site: '@silikaproject',
+    title: 'SILIKA - Silica Sand Mining & RWA Tokenization',
+    description: 'Real World Asset tokenization of silica sand mining. Earn real yield from verified mineral production.',
+    images: ['https://silikaproject.com/images/og-image.jpg'],
   },
 }
 
@@ -55,16 +46,18 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${poppins.variable} ${ibmPlexSans.variable} ${playfair.variable}`}>
+    <html lang="en" className={`${inter.variable} ${jakarta.variable}`}>
       <body className="bg-boil-dark text-white font-inter antialiased">
-        <div className="min-h-screen flex flex-col">
-          <Header />
-          <main className="flex-1">
-            {children}
-          </main>
-          <Footer />
-        </div>
-        <div className="fixed inset-0 bg-energy-glow pointer-events-none" />
+        <Web3Provider>
+          <div className="min-h-screen flex flex-col">
+            <Header />
+            <main className="flex-1 pt-20">
+              {children}
+            </main>
+            <Footer />
+          </div>
+          <div className="fixed inset-0 bg-energy-glow pointer-events-none" />
+        </Web3Provider>
       </body>
     </html>
   )

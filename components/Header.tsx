@@ -1,7 +1,8 @@
 'use client'
 
 import { useState } from 'react'
-import { Menu, X, Flame } from 'lucide-react'
+import { Menu, X, Mountain } from 'lucide-react'
+import { ConnectButton } from '@rainbow-me/rainbowkit'
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -13,10 +14,10 @@ export default function Header() {
           {/* Logo */}
           <div className="flex items-center space-x-3">
             <div className="relative">
-              <Flame className="w-10 h-10 text-boil-primary animate-pulse" />
+              <Mountain className="w-10 h-10 text-boil-primary animate-pulse" />
               <div className="absolute inset-0 bg-boil-primary blur-xl opacity-50"></div>
             </div>
-            <span className="text-2xl font-audiowide gradient-text">BOIL</span>
+            <span className="text-2xl font-audiowide gradient-text">SILIKA</span>
           </div>
 
           {/* Desktop Navigation */}
@@ -24,15 +25,17 @@ export default function Header() {
             <a href="/" className="text-gray-300 hover:text-boil-primary transition-colors">Home</a>
             <a href="/dashboard" className="text-gray-300 hover:text-boil-primary transition-colors">Dashboard</a>
             <a href="/marketplace" className="text-gray-300 hover:text-boil-primary transition-colors">Marketplace</a>
-            <a href="/boilscan" className="text-gray-300 hover:text-boil-primary transition-colors">BOILScan</a>
-            <a href="#pools" className="text-gray-300 hover:text-boil-primary transition-colors">Pools</a>
+            <a href="#map" className="text-gray-300 hover:text-boil-primary transition-colors">Mining Map</a>
+            <a href="#pools" className="text-gray-300 hover:text-boil-primary transition-colors">RWA Pools</a>
           </nav>
 
-          {/* Connect Wallet Button */}
+          {/* Connect Wallet Button (RainbowKit) */}
           <div className="hidden md:block">
-            <button className="btn-primary">
-              Connect Wallet
-            </button>
+            <ConnectButton
+              chainStatus="icon"
+              accountStatus="address"
+              showBalance={false}
+            />
           </div>
 
           {/* Mobile Menu Button */}
@@ -51,11 +54,15 @@ export default function Header() {
               <a href="/" className="text-gray-300 hover:text-boil-primary transition-colors">Home</a>
               <a href="/dashboard" className="text-gray-300 hover:text-boil-primary transition-colors">Dashboard</a>
               <a href="/marketplace" className="text-gray-300 hover:text-boil-primary transition-colors">Marketplace</a>
-              <a href="/boilscan" className="text-gray-300 hover:text-boil-primary transition-colors">BOILScan</a>
-              <a href="#pools" className="text-gray-300 hover:text-boil-primary transition-colors">Pools</a>
-              <button className="btn-primary w-full">
-                Connect Wallet
-              </button>
+              <a href="#map" className="text-gray-300 hover:text-boil-primary transition-colors">Mining Map</a>
+              <a href="#pools" className="text-gray-300 hover:text-boil-primary transition-colors">RWA Pools</a>
+              <div className="pt-2">
+                <ConnectButton
+                  chainStatus="icon"
+                  accountStatus="address"
+                  showBalance={false}
+                />
+              </div>
             </nav>
           </div>
         )}

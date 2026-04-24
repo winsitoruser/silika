@@ -70,39 +70,52 @@
   .gradient-text {
     @apply bg-gradient-to-r from-boil-primary to-boil-secondary bg-clip-text text-transparent;
   }
+
+  .gradient-text-premium {
+    background: linear-gradient(135deg, #C9A55C 0%, #4DB6AC 50%, #C9A55C 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradient-shift 3s ease infinite;
+  }
   
   .text-primary {
-    color: #FF6B00;
+    color: #C9A55C;
   }
   
   .text-secondary {
-    color: #FFB800;
+    color: #4DB6AC;
   }
   
   .text-accent {
-    color: #00D4FF;
+    color: #7C6FFF;
   }
   
   .text-muted {
     color: #9CA3AF;
   }
+
+  .text-success {
+    color: #22C55E;
+  }
   
   .card-glow {
-    box-shadow: 0 0 30px rgba(255, 107, 0, 0.1), 0 10px 40px -10px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 0 30px rgba(201, 165, 92, 0.1), 0 10px 40px -10px rgba(0, 0, 0, 0.3);
   }
   
   .card-glow-strong {
-    box-shadow: 0 0 50px rgba(255, 107, 0, 0.2), 0 20px 60px -15px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 50px rgba(201, 165, 92, 0.2), 0 20px 60px -15px rgba(0, 0, 0, 0.4);
   }
   
   .btn-primary {
     @apply bg-boil-primary text-white px-6 py-3 rounded-lg font-semibold transition-all;
-    box-shadow: 0 2px 8px rgba(255, 107, 0, 0.3);
+    box-shadow: 0 2px 8px rgba(201, 165, 92, 0.3);
   }
   
   .btn-primary:hover {
     @apply bg-boil-secondary;
-    box-shadow: 0 4px 12px rgba(255, 107, 0, 0.4);
+    box-shadow: 0 4px 12px rgba(201, 165, 92, 0.4);
     transform: translateY(-1px);
   }
   
@@ -121,7 +134,7 @@
   
   .btn-outline:hover {
     @apply bg-boil-primary text-white;
-    box-shadow: 0 2px 8px rgba(255, 107, 0, 0.3);
+    box-shadow: 0 2px 8px rgba(201, 165, 92, 0.3);
   }
   
   .energy-card {
@@ -132,7 +145,7 @@
   .energy-card:hover {
     @apply border-boil-primary;
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(255, 107, 0, 0.2);
+    box-shadow: 0 4px 12px rgba(201, 165, 92, 0.2);
   }
   
   .energy-card-premium {
@@ -143,7 +156,7 @@
   .energy-card-premium:hover {
     @apply border-boil-primary;
     transform: translateY(-2px);
-    box-shadow: 0 4px 16px rgba(255, 107, 0, 0.3);
+    box-shadow: 0 4px 16px rgba(201, 165, 92, 0.3);
   }
   
   .pool-card {
@@ -200,6 +213,14 @@
     @apply badge bg-boil-accent/10 border-boil-accent/30 text-boil-accent;
   }
   
+  .badge-secondary {
+    @apply badge bg-boil-secondary/10 border-boil-secondary/30 text-boil-secondary;
+  }
+  
+  .badge-accent {
+    @apply badge bg-boil-accent/10 border-boil-accent/30 text-boil-accent;
+  }
+  
   .divider {
     @apply h-px w-full bg-gradient-to-r from-transparent via-boil-border to-transparent my-8;
   }
@@ -233,25 +254,25 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #0B0B0F;
+  background: #0A0E1A;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #FF6B00;
+  background: #C9A55C;
   border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #FFB800;
+  background: #4DB6AC;
 }
 
 /* Animations */
 @keyframes glow {
   0% {
-    box-shadow: 0 0 5px rgba(255, 107, 0, 0.5), 0 0 10px rgba(255, 107, 0, 0.3);
+    box-shadow: 0 0 5px rgba(201, 165, 92, 0.5), 0 0 10px rgba(201, 165, 92, 0.3);
   }
   100% {
-    box-shadow: 0 0 20px rgba(255, 107, 0, 0.8), 0 0 30px rgba(255, 107, 0, 0.5);
+    box-shadow: 0 0 20px rgba(201, 165, 92, 0.8), 0 0 30px rgba(201, 165, 92, 0.5);
   }
 }
 

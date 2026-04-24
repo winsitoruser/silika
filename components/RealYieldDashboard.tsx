@@ -11,7 +11,7 @@ export default function RealYieldDashboard() {
             <span className="gradient-text">Real Yield Transparency</span>
           </h2>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            Every reward is backed by verifiable production data and on-chain proof
+            Every reward is backed by verifiable silica production data and on-chain proof
           </p>
         </div>
 
@@ -28,25 +28,25 @@ export default function RealYieldDashboard() {
               <div className="space-y-4">
                 <div>
                   <div className="flex justify-between mb-2">
-                    <span className="text-gray-400">Staker Rewards</span>
-                    <span className="font-semibold">50%</span>
+                    <span className="text-gray-400">Staker Rewards & Revenue Share</span>
+                    <span className="font-semibold">30%</span>
                   </div>
                   <div className="w-full bg-boil-darker rounded-full h-3">
-                    <div className="bg-gradient-to-r from-boil-primary to-boil-secondary h-3 rounded-full" style={{width: '50%'}}></div>
+                    <div className="bg-gradient-to-r from-boil-primary to-boil-secondary h-3 rounded-full" style={{width: '30%'}}></div>
+                  </div>
+                </div>
+                <div>
+                  <div className="flex justify-between mb-2">
+                    <span className="text-gray-400">Equipment & Infrastructure</span>
+                    <span className="font-semibold">35%</span>
+                  </div>
+                  <div className="w-full bg-boil-darker rounded-full h-3">
+                    <div className="bg-gradient-to-r from-boil-secondary to-boil-accent h-3 rounded-full" style={{width: '35%'}}></div>
                   </div>
                 </div>
                 <div>
                   <div className="flex justify-between mb-2">
                     <span className="text-gray-400">Buyback & Burn</span>
-                    <span className="font-semibold">20%</span>
-                  </div>
-                  <div className="w-full bg-boil-darker rounded-full h-3">
-                    <div className="bg-gradient-to-r from-boil-secondary to-boil-accent h-3 rounded-full" style={{width: '20%'}}></div>
-                  </div>
-                </div>
-                <div>
-                  <div className="flex justify-between mb-2">
-                    <span className="text-gray-400">Reinvestment</span>
                     <span className="font-semibold">15%</span>
                   </div>
                   <div className="w-full bg-boil-darker rounded-full h-3">
@@ -55,16 +55,16 @@ export default function RealYieldDashboard() {
                 </div>
                 <div>
                   <div className="flex justify-between mb-2">
-                    <span className="text-gray-400">Treasury Reserve</span>
-                    <span className="font-semibold">10%</span>
+                    <span className="text-gray-400">Working Capital & Compliance</span>
+                    <span className="font-semibold">15%</span>
                   </div>
                   <div className="w-full bg-boil-darker rounded-full h-3">
-                    <div className="bg-boil-success h-3 rounded-full" style={{width: '10%'}}></div>
+                    <div className="bg-boil-success h-3 rounded-full" style={{width: '15%'}}></div>
                   </div>
                 </div>
                 <div>
                   <div className="flex justify-between mb-2">
-                    <span className="text-gray-400">DAO & Grants</span>
+                    <span className="text-gray-400">Reserve Fund & Growth</span>
                     <span className="font-semibold">5%</span>
                   </div>
                   <div className="w-full bg-boil-darker rounded-full h-3">
@@ -84,19 +84,19 @@ export default function RealYieldDashboard() {
               </div>
               <div className="space-y-4">
                 <div className="bg-boil-darker rounded-lg p-4">
-                  <div className="text-sm text-gray-400 mb-1">Daily Production</div>
-                  <div className="text-2xl font-bold text-boil-primary">2,850 bpd</div>
-                  <div className="text-xs text-boil-success mt-1">+12.5% from last month</div>
+                  <div className="text-sm text-gray-400 mb-1">Year 1 Revenue Target</div>
+                  <div className="text-2xl font-bold text-boil-primary">$2.6M</div>
+                  <div className="text-xs text-boil-success mt-1">CV. MTS Phase 1 operations</div>
                 </div>
                 <div className="bg-boil-darker rounded-lg p-4">
-                  <div className="text-sm text-gray-400 mb-1">Last Revenue Cycle</div>
-                  <div className="text-2xl font-bold text-boil-secondary">$1,247,000</div>
-                  <div className="text-xs text-gray-400 mt-1">Verified on-chain</div>
+                  <div className="text-sm text-gray-400 mb-1">Year 5 Revenue Target</div>
+                  <div className="text-2xl font-bold text-boil-secondary">$62.7M</div>
+                  <div className="text-xs text-gray-400 mt-1">+2,311% growth · PT. MPS at scale</div>
                 </div>
                 <div className="bg-boil-darker rounded-lg p-4">
-                  <div className="text-sm text-gray-400 mb-1">Next Distribution</div>
-                  <div className="text-2xl font-bold text-boil-accent">7 days</div>
-                  <div className="text-xs text-gray-400 mt-1">Estimated: $623,500</div>
+                  <div className="text-sm text-gray-400 mb-1">EBITDA Year 5</div>
+                  <div className="text-2xl font-bold text-boil-accent">$24.9M</div>
+                  <div className="text-xs text-gray-400 mt-1">IRR 17.4% · Payback 4.2yr</div>
                 </div>
               </div>
             </div>
@@ -108,22 +108,22 @@ export default function RealYieldDashboard() {
               <div className="w-16 h-16 bg-boil-primary/20 rounded-xl flex items-center justify-center mx-auto mb-4">
                 <CheckCircle className="text-boil-primary" size={32} />
               </div>
-              <h4 className="font-bold mb-2">Oracle Verified</h4>
-              <p className="text-sm text-gray-400">Multi-signature data verification from licensed operators</p>
+              <h4 className="font-bold mb-2">PoP Oracle Verified</h4>
+              <p className="text-sm text-gray-400">Proof-of-Production Oracle + DRTR real-time on-chain verification</p>
             </div>
             <div className="energy-card text-center">
               <div className="w-16 h-16 bg-boil-secondary/20 rounded-xl flex items-center justify-center mx-auto mb-4">
                 <Activity className="text-boil-secondary" size={32} />
               </div>
-              <h4 className="font-bold mb-2">Real-Time Updates</h4>
-              <p className="text-sm text-gray-400">Production and revenue data updated every 24 hours</p>
+              <h4 className="font-bold mb-2">BSC Settlement (~3s)</h4>
+              <p className="text-sm text-gray-400">Instantaneous finality via BNB Smart Chain blockchain execution</p>
             </div>
             <div className="energy-card text-center">
               <div className="w-16 h-16 bg-boil-accent/20 rounded-xl flex items-center justify-center mx-auto mb-4">
                 <BarChart3 className="text-boil-accent" size={32} />
               </div>
-              <h4 className="font-bold mb-2">Public Audits</h4>
-              <p className="text-sm text-gray-400">All smart contracts and treasuries audited by CertiK</p>
+              <h4 className="font-bold mb-2">IUP-OPK + OJK Compliant</h4>
+              <p className="text-sm text-gray-400">Mining licenses, AMDAL assessment, OJK digital asset registration</p>
             </div>
           </div>
         </div>

@@ -7,18 +7,16 @@ export default function StakingOverview() {
   const [stakeAmount, setStakeAmount] = useState('')
   const [lockPeriod, setLockPeriod] = useState('90')
 
-  const multipliers = {
-    '0': 1.0,
-    '30': 1.1,
-    '90': 1.25,
-    '180': 1.5,
-    '365': 2.0
+  const apyRates: { [key: string]: number } = {
+    '0': 10,
+    '30': 15,
+    '90': 22,
+    '180': 35,
+    '365': 53
   }
 
   const calculateAPY = () => {
-    const baseAPY = 45
-    const multiplier = multipliers[lockPeriod as keyof typeof multipliers]
-    return (baseAPY * multiplier).toFixed(2)
+    return apyRates[lockPeriod as keyof typeof apyRates]?.toFixed(2) || '10.00'
   }
 
   const calculateRewards = () => {
@@ -33,10 +31,10 @@ export default function StakingOverview() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-audiowide mb-4">
-            <span className="gradient-text">Stake & Earn</span>
+            <span className="gradient-text">Stake SILIKA & Earn</span>
           </h2>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            Lock your BOIL tokens and earn real yield from energy production
+            Lock your SILIKA tokens and earn real yield from silica sand production
           </p>
         </div>
 
@@ -60,7 +58,7 @@ export default function StakingOverview() {
                     className="w-full bg-boil-darker border border-boil-border rounded-lg px-4 py-3 text-lg focus:outline-none focus:border-boil-primary"
                   />
                   <span className="absolute right-4 top-1/2 -translate-y-1/2 text-boil-primary font-semibold">
-                    BOIL
+                    SILIKA
                   </span>
                 </div>
               </div>
@@ -71,7 +69,7 @@ export default function StakingOverview() {
                   Lock Period
                 </label>
                 <div className="grid grid-cols-5 gap-2">
-                  {Object.entries(multipliers).map(([days, mult]) => (
+                  {Object.entries(apyRates).map(([days, apy]) => (
                     <button
                       key={days}
                       onClick={() => setLockPeriod(days)}
@@ -82,7 +80,7 @@ export default function StakingOverview() {
                       }`}
                     >
                       <div className="text-xs mb-1">{days === '0' ? 'Flex' : `${days}d`}</div>
-                      <div className="text-sm font-bold">{mult}×</div>
+                      <div className="text-sm font-bold">{String(apy)}%</div>
                     </button>
                   ))}
                 </div>
@@ -113,7 +111,7 @@ export default function StakingOverview() {
               {/* Stake Button */}
               <button className="btn-primary w-full text-lg py-4">
                 <Lock className="inline-block mr-2" size={20} />
-                Stake BOIL
+                Stake SILIKA
               </button>
             </div>
           </div>
@@ -133,23 +131,23 @@ export default function StakingOverview() {
               <div className="space-y-3">
                 <div className="flex justify-between items-center py-2 border-b border-boil-border">
                   <span className="text-gray-400">Flexible (0 days)</span>
-                  <span className="font-semibold text-white">1.0× Base APY</span>
+                  <span className="font-semibold text-white">8–12% APY</span>
                 </div>
                 <div className="flex justify-between items-center py-2 border-b border-boil-border">
                   <span className="text-gray-400">30 days</span>
-                  <span className="font-semibold text-boil-secondary">1.1× Base APY</span>
+                  <span className="font-semibold text-boil-secondary">15% APY</span>
                 </div>
                 <div className="flex justify-between items-center py-2 border-b border-boil-border">
                   <span className="text-gray-400">90 days</span>
-                  <span className="font-semibold text-boil-secondary">1.25× Base APY</span>
+                  <span className="font-semibold text-boil-secondary">22% + 15% Quarterly Revenue Share</span>
                 </div>
                 <div className="flex justify-between items-center py-2 border-b border-boil-border">
                   <span className="text-gray-400">180 days</span>
-                  <span className="font-semibold text-boil-primary">1.5× Base APY</span>
+                  <span className="font-semibold text-boil-primary">35% APY</span>
                 </div>
                 <div className="flex justify-between items-center py-2">
                   <span className="text-gray-400">365 days</span>
-                  <span className="font-semibold text-boil-primary">2.0× Base APY</span>
+                  <span className="font-semibold text-boil-primary">53% APY (Max)</span>
                 </div>
               </div>
             </div>
@@ -161,29 +159,29 @@ export default function StakingOverview() {
                 </div>
                 <div>
                   <h4 className="text-xl font-bold">Key Features</h4>
-                  <p className="text-sm text-gray-400">Why stake with BOIL</p>
+                  <p className="text-sm text-gray-400">Why stake with SILIKA</p>
                 </div>
               </div>
               <ul className="space-y-3">
                 <li className="flex items-start">
                   <div className="w-2 h-2 bg-boil-primary rounded-full mt-2 mr-3"></div>
                   <div>
-                    <p className="font-semibold">Real Yield from Energy</p>
-                    <p className="text-sm text-gray-400">Backed by verified oil production revenue</p>
+                    <p className="font-semibold">15% Buyback + 30% Revenue Share</p>
+                    <p className="text-sm text-gray-400">Token value accrual backed by real silica production revenue</p>
                   </div>
                 </li>
                 <li className="flex items-start">
                   <div className="w-2 h-2 bg-boil-secondary rounded-full mt-2 mr-3"></div>
                   <div>
-                    <p className="font-semibold">Flexible or Fixed Terms</p>
-                    <p className="text-sm text-gray-400">Choose your lock period based on your strategy</p>
+                    <p className="font-semibold">B2B Purchase Discounts (5–25%)</p>
+                    <p className="text-sm text-gray-400">Token holders get discounts on physical SiO₂ across all 4 grades</p>
                   </div>
                 </li>
                 <li className="flex items-start">
                   <div className="w-2 h-2 bg-boil-accent rounded-full mt-2 mr-3"></div>
                   <div>
-                    <p className="font-semibold">NFT Boost Available</p>
-                    <p className="text-sm text-gray-400">Multiply your rewards with Energy NFTs</p>
+                    <p className="font-semibold">DAO Governance (100K threshold)</p>
+                    <p className="text-sm text-gray-400">Quadratic voting on expansion, capital deployment & partnerships</p>
                   </div>
                 </li>
               </ul>

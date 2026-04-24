@@ -1,0 +1,35 @@
+{
+  "name": "boil-staking-contracts",
+  "version": "1.0.0",
+  "description": "BOIL RWA Staking Smart Contracts for Binance Smart Chain (BSC/BEP-20)",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:bsc": "hardhat run scripts/deploy.js --network bsc",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network bscTestnet",
+    "verify:bsc": "hardhat verify --network bsc",
+    "verify:testnet": "hardhat verify --network bscTestnet",
+    "node": "hardhat node"
+  },
+  "keywords": [
+    "boil",
+    "staking",
+    "bsc",
+    "binance-smart-chain",
+    "bep20",
+    "rwa",
+    "smart-contracts"
+  ],
+  "author": "BOIL Energy",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@nomiclabs/hardhat-etherscan": "^3.1.7",
+    "@openzeppelin/contracts": "^4.9.3",
+    "dotenv": "^16.3.1",
+    "hardhat": "^2.17.2"
+  },
+  "dependencies": {}
+}

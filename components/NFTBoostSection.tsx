@@ -1,10 +1,10 @@
 'use client'
 
-import { Award, Zap, Crown, Star } from 'lucide-react'
+import { Award, Hammer, Crown, Star } from 'lucide-react'
 
 const nftTiers = [
   {
-    name: 'Standard Energy NFT',
+    name: 'Standard Mining NFT',
     boost: '+10%',
     icon: Star,
     rarity: 'Common',
@@ -13,7 +13,7 @@ const nftTiers = [
     bgColor: 'bg-gray-500/20'
   },
   {
-    name: 'Pro Energy NFT',
+    name: 'Pro Mining NFT',
     boost: '+25%',
     icon: Award,
     rarity: 'Rare',
@@ -22,9 +22,9 @@ const nftTiers = [
     bgColor: 'bg-boil-accent/20'
   },
   {
-    name: 'Elite Energy NFT',
+    name: 'Elite Mining NFT',
     boost: '+50%',
-    icon: Zap,
+    icon: Hammer,
     rarity: 'Epic',
     description: 'Backed by real project partnerships',
     color: 'text-boil-secondary',
@@ -47,10 +47,10 @@ export default function NFTBoostSection() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-audiowide mb-4">
-            <span className="gradient-text">NFT Yield Boost</span>
+            <span className="gradient-text">Mining NFT Boost</span>
           </h2>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            Amplify your rewards with Energy NFTs — functional assets that multiply your yield
+            Amplify your rewards with Mining NFTs — functional assets that multiply your yield
           </p>
         </div>
 
@@ -86,7 +86,7 @@ export default function NFTBoostSection() {
                 <span className="text-2xl font-bold text-boil-primary">1</span>
               </div>
               <h4 className="font-semibold mb-2">Mint or Buy NFT</h4>
-              <p className="text-sm text-gray-400">Acquire Energy NFTs from marketplace or community events</p>
+              <p className="text-sm text-gray-400">Acquire Mining NFTs from marketplace or community events</p>
             </div>
             <div className="text-center">
               <div className="w-12 h-12 bg-boil-secondary/20 rounded-full flex items-center justify-center mx-auto mb-4">

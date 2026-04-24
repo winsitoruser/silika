@@ -1,112 +1,119 @@
 'use client'
 
-import { TrendingUp, Users, DollarSign, Droplet, BarChart3, Activity, Clock, Target } from 'lucide-react'
+import { TrendingUp, Users, DollarSign, Mountain, BarChart3, Activity, Clock, Target } from 'lucide-react'
 import { LineChart, Line, AreaChart, Area, BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from 'recharts'
 
 export default function AdvancedStats() {
-  // Chart data
+  // 5-Year Revenue Projections (from whitepaper)
   const tvlData = [
-    { month: 'Jan', value: 5.2 },
-    { month: 'Feb', value: 5.8 },
-    { month: 'Mar', value: 6.4 },
-    { month: 'Apr', value: 7.1 },
-    { month: 'May', value: 7.8 },
-    { month: 'Jun', value: 9.1 }
+    { month: 'Year 1', value: 2.6 },
+    { month: 'Year 2', value: 5.5 },
+    { month: 'Year 3', value: 13.6 },
+    { month: 'Year 4', value: 38.2 },
+    { month: 'Year 5', value: 62.7 }
   ]
 
+  // Market grade progression (price per ton & margin)
   const productionData = [
-    { site: 'Sumatra', production: 1850, apy: 58 },
-    { site: 'Riau', production: 2100, apy: 62 },
-    { site: 'PNG', production: 0, apy: 75 }
+    { site: 'Construction', production: 15, apy: 6.7 },
+    { site: 'Industrial', production: 28, apy: 36.4 },
+    { site: 'Glass', production: 50, apy: 53.8 },
+    { site: 'Optical/PV', production: 220, apy: 83.4 }
   ]
 
+  // CAPEX deployment phases
   const stakersGrowth = [
-    { week: 'W1', stakers: 3200 },
-    { week: 'W2', stakers: 3550 },
-    { week: 'W3', stakers: 3850 },
-    { week: 'W4', stakers: 4200 },
-    { week: 'W5', stakers: 4600 },
-    { week: 'W6', stakers: 4895 }
+    { week: 'Ph1 Y1', stakers: 3.14 },
+    { week: 'Ph2 Y2', stakers: 6.0 },
+    { week: 'Ph3 Y3', stakers: 14.0 },
+    { week: 'Ph3 Y4', stakers: 22.0 },
+    { week: 'Ph3 Y5', stakers: 30.0 }
   ]
 
+  // Token Distribution (from whitepaper)
   const portfolioDistribution = [
-    { name: 'Sumatra Pool', value: 3.2, color: '#FF6B00' },
-    { name: 'Riau Pool', value: 4.1, color: '#FFB800' },
-    { name: 'PNG Pool', value: 1.8, color: '#FFA500' }
+    { name: 'Public Sale', value: 20, color: '#C9A55C' },
+    { name: 'Private & Seed', value: 20, color: '#4DB6AC' },
+    { name: 'Reserve Pool', value: 20, color: '#1E6A9E' },
+    { name: 'Ecosystem & DeFi', value: 15, color: '#7C6FFF' },
+    { name: 'Team & Founders', value: 10, color: '#59C3D1' },
+    { name: 'Buyback Reserve', value: 6, color: '#0D2F4F' },
+    { name: 'Advisors', value: 5, color: '#9FB4BB' },
+    { name: 'Community', value: 4, color: '#3D8AB5' }
   ]
 
   const stats = [
     {
-      label: 'Total Value Locked',
-      value: 'Coming Soon',
-      change: '',
-      trend: 'stable',
-      icon: DollarSign,
+      label: 'Proven Reserves',
+      value: '137.77M m³',
+      change: '159yr life',
+      trend: 'up',
+      icon: Mountain,
       color: 'primary',
-      detail: 'Staking not yet open'
+      detail: 'Geologically verified'
     },
     {
-      label: 'Average APY',
-      value: 'Coming Soon',
-      change: '',
-      trend: 'stable',
+      label: 'Year 5 Revenue',
+      value: '$62.7M',
+      change: '+2,311%',
+      trend: 'up',
       icon: TrendingUp,
       color: 'secondary',
-      detail: 'To be announced'
+      detail: 'Projected growth'
     },
     {
-      label: 'Active Stakers',
-      value: '0',
-      change: '',
-      trend: 'stable',
-      icon: Users,
+      label: 'EBITDA Year 5',
+      value: '$24.9M',
+      change: 'Operating',
+      trend: 'up',
+      icon: DollarSign,
       color: 'accent',
-      detail: 'Pre-launch phase'
+      detail: 'Operating earnings'
     },
     {
-      label: 'Daily Production',
-      value: 'Coming Soon',
-      change: '',
-      trend: 'stable',
-      icon: Droplet,
-      color: 'success',
-      detail: 'Operations pending'
-    },
-    {
-      label: 'Total Rewards Distributed',
-      value: '$0',
-      change: '',
-      trend: 'stable',
+      label: 'IRR',
+      value: '17.4%',
+      change: '>12-15% hurdle',
+      trend: 'up',
       icon: BarChart3,
-      color: 'primary',
-      detail: 'Not started yet'
-    },
-    {
-      label: 'Network Uptime',
-      value: '99.98%',
-      change: 'Stable',
-      trend: 'stable',
-      icon: Activity,
       color: 'success',
-      detail: '365 days'
+      detail: 'Internal rate of return'
     },
     {
-      label: 'Avg. Stake Duration',
-      value: 'N/A',
-      change: '',
+      label: 'Payback Period',
+      value: '4.2 Years',
+      change: 'Full recovery',
       trend: 'stable',
       icon: Clock,
-      color: 'secondary',
-      detail: 'Coming soon'
+      color: 'primary',
+      detail: 'Capital recovery'
     },
     {
-      label: 'Yield Efficiency',
-      value: 'N/A',
-      change: '',
+      label: 'Total CAPEX',
+      value: '~$30M',
+      change: '5yr phased',
+      trend: 'stable',
+      icon: Activity,
+      color: 'secondary',
+      detail: '3 phases'
+    },
+    {
+      label: 'Token Price',
+      value: '$0.015',
+      change: 'BEP-20',
       trend: 'stable',
       icon: Target,
       color: 'accent',
-      detail: 'Coming soon'
+      detail: '2.5B fixed supply'
+    },
+    {
+      label: 'NPV @ 12%',
+      value: '$1.185M',
+      change: 'Net PV',
+      trend: 'up',
+      icon: Users,
+      color: 'success',
+      detail: 'Net present value'
     }
   ]
 
@@ -170,8 +177,8 @@ export default function AdvancedStats() {
           <div className="energy-card-premium p-6">
             <div className="flex items-center justify-between mb-6">
               <div>
-                <h3 className="text-xl font-bold mb-1">Total Value Locked Growth</h3>
-                <p className="text-sm text-gray-400">6-month trend (in millions USD)</p>
+                <h3 className="text-xl font-bold mb-1">5-Year Revenue Projection</h3>
+                <p className="text-sm text-gray-400">$2.6M → $62.7M (+2,311% growth)</p>
               </div>
               <BarChart3 className="text-primary" size={24} />
             </div>
@@ -179,20 +186,20 @@ export default function AdvancedStats() {
               <AreaChart data={tvlData}>
                 <defs>
                   <linearGradient id="colorTVL" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="5%" stopColor="#FF6B00" stopOpacity={0.4}/>
-                    <stop offset="50%" stopColor="#FFB800" stopOpacity={0.2}/>
-                    <stop offset="95%" stopColor="#FF6B00" stopOpacity={0}/>
+                    <stop offset="5%" stopColor="#C9A55C" stopOpacity={0.4}/>
+                    <stop offset="50%" stopColor="#4DB6AC" stopOpacity={0.2}/>
+                    <stop offset="95%" stopColor="#C9A55C" stopOpacity={0}/>
                   </linearGradient>
                 </defs>
                 <CartesianGrid strokeDasharray="3 3" stroke="#2A2A35" opacity={0.3} />
                 <XAxis dataKey="month" stroke="#999" style={{ fontSize: '12px' }} />
                 <YAxis stroke="#999" style={{ fontSize: '12px' }} />
                 <Tooltip 
-                  contentStyle={{ backgroundColor: '#141419', border: '2px solid #FF6B00', borderRadius: '12px', padding: '12px' }}
-                  labelStyle={{ color: '#FFB800', fontWeight: 'bold' }}
+                  contentStyle={{ backgroundColor: '#141419', border: '2px solid #C9A55C', borderRadius: '12px', padding: '12px' }}
+                  labelStyle={{ color: '#C9A55C', fontWeight: 'bold' }}
                   itemStyle={{ color: '#fff' }}
                 />
-                <Area type="monotone" dataKey="value" stroke="#FF6B00" strokeWidth={3} fillOpacity={1} fill="url(#colorTVL)" />
+                <Area type="monotone" dataKey="value" stroke="#C9A55C" strokeWidth={3} fillOpacity={1} fill="url(#colorTVL)" />
               </AreaChart>
             </ResponsiveContainer>
           </div>
@@ -201,25 +208,25 @@ export default function AdvancedStats() {
           <div className="energy-card-premium p-6">
             <div className="flex items-center justify-between mb-6">
               <div>
-                <h3 className="text-xl font-bold mb-1">Production Sites Performance</h3>
-                <p className="text-sm text-gray-400">Daily production vs APY</p>
+                <h3 className="text-xl font-bold mb-1">Market Grade Progression</h3>
+                <p className="text-sm text-gray-400">Price per ton vs profit margin by grade</p>
               </div>
-              <Droplet className="text-secondary" size={24} />
+              <Mountain className="text-secondary" size={24} />
             </div>
             <ResponsiveContainer width="100%" height={250}>
               <BarChart data={productionData}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#2A2A35" opacity={0.3} />
                 <XAxis dataKey="site" stroke="#999" style={{ fontSize: '12px' }} />
-                <YAxis yAxisId="left" stroke="#FFB800" style={{ fontSize: '12px' }} />
-                <YAxis yAxisId="right" orientation="right" stroke="#FF6B00" style={{ fontSize: '12px' }} />
+                <YAxis yAxisId="left" stroke="#C9A55C" style={{ fontSize: '12px' }} />
+                <YAxis yAxisId="right" orientation="right" stroke="#4DB6AC" style={{ fontSize: '12px' }} />
                 <Tooltip 
-                  contentStyle={{ backgroundColor: '#141419', border: '2px solid #FFB800', borderRadius: '12px', padding: '12px' }}
-                  labelStyle={{ color: '#FFB800', fontWeight: 'bold' }}
+                  contentStyle={{ backgroundColor: '#141419', border: '2px solid #C9A55C', borderRadius: '12px', padding: '12px' }}
+                  labelStyle={{ color: '#C9A55C', fontWeight: 'bold' }}
                   itemStyle={{ color: '#fff' }}
                 />
                 <Legend wrapperStyle={{ paddingTop: '10px' }} />
-                <Bar yAxisId="left" dataKey="production" fill="#FFB800" name="Production (bpd)" radius={[8, 8, 0, 0]} />
-                <Bar yAxisId="right" dataKey="apy" fill="#FF6B00" name="APY (%)" radius={[8, 8, 0, 0]} />
+                <Bar yAxisId="left" dataKey="production" fill="#C9A55C" name="Price ($/ton)" radius={[8, 8, 0, 0]} />
+                <Bar yAxisId="right" dataKey="apy" fill="#4DB6AC" name="Margin (%)" radius={[8, 8, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -228,8 +235,8 @@ export default function AdvancedStats() {
           <div className="energy-card-premium p-6">
             <div className="flex items-center justify-between mb-6">
               <div>
-                <h3 className="text-xl font-bold mb-1">Active Stakers Growth</h3>
-                <p className="text-sm text-gray-400">6-week community expansion</p>
+                <h3 className="text-xl font-bold mb-1">CAPEX Deployment</h3>
+                <p className="text-sm text-gray-400">Cumulative capital deployed ($M)</p>
               </div>
               <Users className="text-accent" size={24} />
             </div>
@@ -237,20 +244,20 @@ export default function AdvancedStats() {
               <LineChart data={stakersGrowth}>
                 <defs>
                   <linearGradient id="lineGradient" x1="0" y1="0" x2="1" y2="0">
-                    <stop offset="0%" stopColor="#FF6B00" />
-                    <stop offset="50%" stopColor="#FFB800" />
-                    <stop offset="100%" stopColor="#FF6B00" />
+                    <stop offset="0%" stopColor="#C9A55C" />
+                    <stop offset="50%" stopColor="#4DB6AC" />
+                    <stop offset="100%" stopColor="#C9A55C" />
                   </linearGradient>
                 </defs>
                 <CartesianGrid strokeDasharray="3 3" stroke="#2A2A35" opacity={0.3} />
                 <XAxis dataKey="week" stroke="#999" style={{ fontSize: '12px' }} />
                 <YAxis stroke="#999" style={{ fontSize: '12px' }} />
                 <Tooltip 
-                  contentStyle={{ backgroundColor: '#141419', border: '2px solid #FF6B00', borderRadius: '12px', padding: '12px' }}
-                  labelStyle={{ color: '#FFB800', fontWeight: 'bold' }}
+                  contentStyle={{ backgroundColor: '#141419', border: '2px solid #C9A55C', borderRadius: '12px', padding: '12px' }}
+                  labelStyle={{ color: '#C9A55C', fontWeight: 'bold' }}
                   itemStyle={{ color: '#fff' }}
                 />
-                <Line type="monotone" dataKey="stakers" stroke="url(#lineGradient)" strokeWidth={4} dot={{ fill: '#FFB800', stroke: '#FF6B00', strokeWidth: 2, r: 5 }} activeDot={{ r: 7 }} />
+                <Line type="monotone" dataKey="stakers" stroke="url(#lineGradient)" strokeWidth={4} dot={{ fill: '#4DB6AC', stroke: '#C9A55C', strokeWidth: 2, r: 5 }} activeDot={{ r: 7 }} name="CAPEX ($M)" />
               </LineChart>
             </ResponsiveContainer>
           </div>
@@ -259,8 +266,8 @@ export default function AdvancedStats() {
           <div className="energy-card-premium p-6">
             <div className="flex items-center justify-between mb-6">
               <div>
-                <h3 className="text-xl font-bold mb-1">Portfolio Distribution</h3>
-                <p className="text-sm text-gray-400">TVL by pool (in millions USD)</p>
+                <h3 className="text-xl font-bold mb-1">Token Distribution</h3>
+                <p className="text-sm text-gray-400">2.5B SILIKA allocation (%)</p>
               </div>
               <Target className="text-success" size={24} />
             </div>
@@ -271,7 +278,7 @@ export default function AdvancedStats() {
                   cx="50%"
                   cy="50%"
                   labelLine={false}
-                  label={({ name, value, percent }) => `${name}: $${value}M (${(percent * 100).toFixed(1)}%)`}
+                  label={({ name, value, percent }) => `${name}: ${value}%`}
                   outerRadius={85}
                   innerRadius={40}
                   fill="#8884d8"
@@ -283,9 +290,9 @@ export default function AdvancedStats() {
                   ))}
                 </Pie>
                 <Tooltip 
-                  contentStyle={{ backgroundColor: '#141419', border: '2px solid #FFB800', borderRadius: '12px', padding: '12px' }}
-                  labelStyle={{ color: '#FFB800', fontWeight: 'bold' }}
-                  formatter={(value: any) => [`$${value}M`, 'TVL']}
+                  contentStyle={{ backgroundColor: '#141419', border: '2px solid #C9A55C', borderRadius: '12px', padding: '12px' }}
+                  labelStyle={{ color: '#C9A55C', fontWeight: 'bold' }}
+                  formatter={(value: any) => [`${value}%`, 'Allocation']}
                 />
               </PieChart>
             </ResponsiveContainer>
@@ -301,20 +308,20 @@ export default function AdvancedStats() {
             </div>
             <div className="space-y-3">
               <div className="flex justify-between text-sm">
-                <span className="text-gray-400">Reserve Ratio</span>
-                <span className="font-semibold text-gray-500">Coming Soon</span>
+                <span className="text-gray-400">Buyback Mechanism</span>
+                <span className="font-semibold">15% of revenue</span>
               </div>
               <div className="flex justify-between text-sm">
-                <span className="text-gray-400">Buyback Balance</span>
-                <span className="font-semibold">$0</span>
+                <span className="text-gray-400">Revenue Share</span>
+                <span className="font-semibold">30% to holders</span>
               </div>
               <div className="flex justify-between text-sm">
-                <span className="text-gray-400">DAO Treasury</span>
-                <span className="font-semibold">$0</span>
+                <span className="text-gray-400">Insurance Budget</span>
+                <span className="font-semibold">~$245K/yr</span>
               </div>
               <div className="flex justify-between text-sm mt-4 pt-3 border-t border-boil-border">
-                <span className="text-gray-400 text-xs">Presale Start</span>
-                <span className="font-semibold text-primary text-xs">Dec 5, 2025</span>
+                <span className="text-gray-400 text-xs">Public Sale Cap</span>
+                <span className="font-semibold text-primary text-xs">$7.5M (500M tokens)</span>
               </div>
             </div>
           </div>
@@ -326,20 +333,20 @@ export default function AdvancedStats() {
             </div>
             <div className="space-y-3">
               <div className="flex justify-between text-sm">
-                <span className="text-gray-400">Active Wells</span>
-                <span className="font-semibold text-gray-500">Coming Soon</span>
+                <span className="text-gray-400">Operating Entities</span>
+                <span className="font-semibold">CV. MTS + PT. MPS</span>
               </div>
               <div className="flex justify-between text-sm">
-                <span className="text-gray-400">Operating Efficiency</span>
-                <span className="font-semibold text-gray-500">N/A</span>
+                <span className="text-gray-400">Market Grades</span>
+                <span className="font-semibold">5 (Const → Semicon)</span>
               </div>
               <div className="flex justify-between text-sm">
-                <span className="text-gray-400">Monthly Growth</span>
-                <span className="font-semibold text-gray-500">N/A</span>
+                <span className="text-gray-400">Reserve Life</span>
+                <span className="font-semibold text-primary">159 Years</span>
               </div>
               <div className="flex justify-between text-sm mt-4 pt-3 border-t border-boil-border">
-                <span className="text-gray-400 text-xs">Operations Start</span>
-                <span className="font-semibold text-secondary text-xs">Post-Launch</span>
+                <span className="text-gray-400 text-xs">Compliance</span>
+                <span className="font-semibold text-secondary text-xs">IUP-OPK + OJK</span>
               </div>
             </div>
           </div>

@@ -8,21 +8,26 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'boil-dark': '#0B0B0F',
-        'boil-darker': '#060608',
-        'boil-primary': '#FF6B00',
-        'boil-secondary': '#FFB800',
-        'boil-accent': '#00D4FF',
-        'boil-success': '#00FF88',
-        'boil-card': '#141419',
-        'boil-border': '#2A2A35',
+        'boil-dark': '#03161A',
+        'boil-darker': '#020D11',
+        'boil-primary': '#59C3D1',
+        'boil-secondary': '#1E6A9E',
+        'boil-accent': '#9ECAFF',
+        'boil-success': '#22C55E',
+        'boil-card': '#0F1419',
+        'boil-border': '#1A2A35',
+        'primary': '#59C3D1',
+        'secondary': '#1E6A9E',
+        'accent': '#9ECAFF',
+        'success': '#22C55E',
       },
       fontFamily: {
-        sans: ['var(--font-poppins)', 'system-ui', '-apple-system', 'sans-serif'],
+        sans: ['var(--font-jakarta)', 'system-ui', '-apple-system', 'sans-serif'],
         body: ['var(--font-inter)', 'system-ui', '-apple-system', 'sans-serif'],
-        heading: ['var(--font-playfair)', 'Georgia', 'Garamond', 'serif'],
+        heading: ['var(--font-jakarta)', 'system-ui', '-apple-system', 'sans-serif'],
+        audiowide: ['var(--font-jakarta)', 'system-ui', '-apple-system', 'sans-serif'],
         mono: ['IBM Plex Mono', 'SF Mono', 'Courier New', 'monospace'],
-        formal: ['var(--font-ibm)', 'Helvetica Neue', 'sans-serif'],
+        formal: ['var(--font-inter)', 'Helvetica Neue', 'sans-serif'],
       },
       letterSpacing: {
         tightest: '-0.04em',
@@ -37,7 +42,7 @@ module.exports = {
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-        'energy-glow': 'radial-gradient(circle at center, rgba(255, 107, 0, 0.15) 0%, transparent 70%)',
+        'energy-glow': 'radial-gradient(circle at center, rgba(89, 195, 209, 0.08) 0%, transparent 70%)',
       },
       animation: {
         'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
@@ -46,8 +51,8 @@ module.exports = {
       },
       keyframes: {
         glow: {
-          '0%': { boxShadow: '0 0 5px rgba(255, 107, 0, 0.5), 0 0 10px rgba(255, 107, 0, 0.3)' },
-          '100%': { boxShadow: '0 0 20px rgba(255, 107, 0, 0.8), 0 0 30px rgba(255, 107, 0, 0.5)' },
+          '0%': { boxShadow: '0 0 5px rgba(89, 195, 209, 0.5), 0 0 10px rgba(89, 195, 209, 0.3)' },
+          '100%': { boxShadow: '0 0 20px rgba(89, 195, 209, 0.8), 0 0 30px rgba(89, 195, 209, 0.5)' },
         },
         float: {
           '0%, 100%': { transform: 'translateY(0px)' },
